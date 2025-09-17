@@ -1,8 +1,12 @@
-# ImageMagick
+# @discere-os/imagemagick.wasm
 
-[![Build Status](https://github.com/ImageMagick/ImageMagick/workflows/main/badge.svg)](https://github.com/ImageMagick/ImageMagick/actions)
-[![Fuzzing Status](https://oss-fuzz-build-logs.storage.googleapis.com/badges/imagemagick.svg)](https://issues.oss-fuzz.com/issues?q=%22project%20ImageMagick%22)
-[![Donate](https://img.shields.io/badge/%24-donate-ff00ff.svg)](https://github.com/sponsors/ImageMagick)
+WebAssembly port of ImageMagick - A free and open-source software suite for editing and manipulating digital images.
+
+[![CI/CD](https://github.com/discere-os/discere-nucleus/actions/workflows/imagemagick-wasm-ci.yml/badge.svg)](https://github.com/discere-os/discere-nucleus/actions)
+[![JSR](https://jsr.io/badges/@discere-os/imagemagick.wasm)](https://jsr.io/@discere-os/imagemagick.wasm)
+[![npm version](https://badge.fury.io/js/@discere-os%2Fimagemagick.wasm.svg)](https://badge.fury.io/js/@discere-os%2Fimagemagick.wasm)
+[![License](https://img.shields.io/badge/License-ImageMagick-blue.svg)](LICENSE)
+[![Status](https://img.shields.io/badge/status-alpha-orange.svg)](https://github.com/discere-os/discere-nucleus)
 
 <p align="center">
 <img align="center" src="https://imagemagick.org/image/wizard.png" alt="ImageMagick logo" width="265" height="353"/>
